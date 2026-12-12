@@ -2,21 +2,21 @@ Spain had a record 97 million foreign tourists in 2025, 16% more than before the
 
 ## What stands out
 
-- **A new record every year since the pandemic.** Arrivals fell to 19 million in 2020, then recovered to 85 million in 2023, 94 million in 2024 and 97 million in 2025. In January to October 2026 there were 90 million, 5% more than in the same months of 2025.
-- **The British come most, but their share is shrinking.** UK residents made 19 million visits in 2025, up only 6% on 2019. Their share of all tourists fell from 23.5% in 2016 to 19.7%.
+- **Three records in a row.** Arrivals fell to 19 million in 2020, then set records of 85 million in 2023, 94 million in 2024 and 97 million in 2025 (the pre-pandemic peak was 84 million in 2019). In January to October 2026 there were 90 million (provisional), 5% more than in the same months of 2025.
+- **The British come most, but their share is shrinking.** UK residents (by where they live, not nationality) made 19 million visits in 2025, up only 6% on 2019. Their share of all tourists fell from 23.5% in 2016 to 19.7%.
 - **Americans more than doubled.** Tourists from the United States went from 2.0 million in 2016 to 4.5 million in 2025.
-- **The French and Germans hold steady.** France (12.8 million) and Germany (12.1 million) are next after the UK, each about 13% of the total.
+- **France and Germany come next.** Tourists from France (12.8 million) and Germany (12.1 million) follow the UK; their shares slipped from 15% each in 2016 to 13% and 12%.
 
 ## Data
 
 - `data/monthly.csv`: one row per month and country of residence: tourists and INE's change from the same month a year earlier.
 - `data/annual.csv`: the same summed by calendar year, for complete years (2016 onwards), with each country's share.
 
-Countries are those INE reports separately: Germany, Belgium, France, Ireland, Italy, the Netherlands, the Nordic countries, Portugal, the United Kingdom, Switzerland, the United States, and the groups Rest of Europe, Rest of the Americas and Rest of the world. Russia is listed separately until February 2022; after that it is part of Rest of Europe.
+Countries are those INE reports separately: Germany, Belgium, France, Ireland, Italy, the Netherlands, the Nordic countries, Portugal, the United Kingdom, Switzerland, the United States, and the groups Rest of Europe, Rest of the Americas and Rest of the world. Russia is listed separately until February 2022; after that it is part of Rest of Europe, which also took in Turkey from January 2022. `All countries` is the total: don't add it to the other rows.
 
 ## Method
 
-Frontur counts tourists, meaning non-residents who stay at least one night, by country of residence (not nationality), combining border counts with surveys at airports, roads, ports and railways. A person who visits twice counts twice. Monthly figures for the countries add up to the total, give or take rounding, except in months when INE withheld Russia.
+Frontur counts tourists, meaning non-residents who stay at least one night, by country of residence (not nationality), combining border counts with surveys at airports, roads, ports and railways. A person who visits twice counts twice. Monthly figures for the countries add up to the total, give or take rounding, except in a few pandemic months (mid-2020 and April 2021) when INE withheld some groups: those months are missing, not zero, and the group has no annual row for that year. Figures for 2026 are provisional.
 
 ## Source and licence
 

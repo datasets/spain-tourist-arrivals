@@ -127,7 +127,7 @@
           {
             "name": "change_on_year_pct",
             "type": "number",
-            "description": "INE's percent change from the same month a year earlier. Blank for the first year."
+            "description": "INE's percent change from the same month a year earlier. Blank in April and May 2021, when the month a year earlier had no arrivals."
           }
         ]
       }
