@@ -145,7 +145,8 @@
         "marginLeft": 56,
         "x": {
           "label": null,
-          "tickFormat": "d"
+          "tickFormat": "d",
+          "type": "point"
         },
         "y": {
           "grid": true,
