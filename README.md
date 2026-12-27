@@ -1,9 +1,9 @@
-Spain had a record 97 million foreign tourists in 2025, 16% more than before the pandemic. The British are still the biggest group, 19 million, but their share has slipped from almost one in four in 2016 to one in five, as visitors from the United States more than doubled. This dataset gives foreign tourists arriving in Spain every month since October 2015, by the country they live in, from Spain's national statistics office (INE).
+Spain had a record 97 million foreign tourists in 2025, 16% more than before the pandemic. The British are still the biggest group, 19 million, but their share slipped from almost one in four in 2016 to one in five by 2023, as visitors from the United States more than doubled. This dataset gives foreign tourists arriving in Spain every month since October 2015, by the country they live in, from Spain's national statistics office (INE).
 
 ## What stands out
 
 - **Three records in a row.** Arrivals fell to 19 million in 2020, then set records of 85 million in 2023, 94 million in 2024 and 97 million in 2025 (the pre-pandemic peak was 84 million in 2019). In January to October 2026 there were 90 million (provisional), 5% more than in the same months of 2025.
-- **The British come most, but their share is shrinking.** UK residents (by where they live, not nationality) made 19 million visits in 2025, up only 6% on 2019. Their share of all tourists fell from 23.5% in 2016 to 19.7%.
+- **The British come most, but with a smaller share than in 2016.** UK residents (by where they live, not nationality) made 19 million visits in 2025, up only 6% on 2019. Their share of all tourists fell from 23.5% in 2016 to 19.6% in 2024, and was 19.7% in 2025.
 - **Americans more than doubled.** Tourists from the United States went from 2.0 million in 2016 to 4.5 million in 2025.
 - **France and Germany come next.** Tourists from France (12.8 million) and Germany (12.1 million) follow the UK; their shares slipped from 15% each in 2016 to 13% and 12%.
 
